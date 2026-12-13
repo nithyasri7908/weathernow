@@ -1,0 +1,6 @@
+{
+  "name": "WeatherNow",
+  "description": "Real-time weather dashboard powered by Open-Meteo Geocoding and Weather APIs with live atmospheric conditions, hourly trends, and 7-day forecasts.",
+  "requestFramePermissions": ["geolocation"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
